@@ -38,4 +38,8 @@ This repository documents my learning journey through coding practice, experimen
 
 ---
 
-\<p align="center">   \<b>Learn. Build. Experiment. Repeat. ⚡\</b>   \<br/>   \<i>One commit at a time.\</i> \</p>
+---
+
+**Learn. Build. Experiment. Repeat. ⚡**
+
+*One commit at a time.*
