@@ -32,9 +32,9 @@ This repository documents my learning journey through coding practice, experimen
 
 ## 🛠️ Tech Stack
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,git,github,vscode](https://skillicons.dev/icons?i=python,git,github,vscode)" />
-\</p>
+## 🛠️ Tech Stack
+
+![Tech Stack](https://skillicons.dev/icons?i=python,git,github,vscode)
 
 ---
 
