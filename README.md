@@ -30,7 +30,7 @@ This repository documents my learning journey through coding practice, experimen
 - [ ] Explore Generative AI
 - [ ] Build Real-World Projects
 
-## 🛠️ Tech Stack
+
 
 ## 🛠️ Tech Stack
 
