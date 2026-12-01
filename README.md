@@ -1,8 +1,13 @@
 # 🚀 AI/ML Journey
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+with+Python](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=24\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=550\&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+with+Python)" /> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+with+Python" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-Learning-yellow?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Learning-yellow?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI%2FML-In%20Progress-blue?style=for-the-badge](https://img.shields.io/badge/AI%2FML-In%20Progress-blue?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-Learning-yellow?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/AI%2FML-In%20Progress-blue?style=for-the-badge" />
+</p>
 
 ## 👨‍💻 About
 
