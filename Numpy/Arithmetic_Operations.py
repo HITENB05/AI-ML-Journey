@@ -21,3 +21,18 @@ print(gst_np)
 
 # p + 18%p = p+0.18*p = p(1+0.18) = 1.18*p
 
+marks = np.array([
+[70, 80, 90],
+[60, 75, 85]
+])
+print(marks[0,1])
+
+print(np.full(6,3))     # it's 1st parameter tells us  how many times and 2nd parameter tells what it is...
+print(np.full((6,3),2))
+
+# 0 - 10 all even numbers
+a = np.arange(0,11,2)
+print(a)
+
+b = np.linspace(0,10,6)
+print(b)
