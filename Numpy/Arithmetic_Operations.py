@@ -57,3 +57,9 @@ arr = np.array(numbers)
 array_result = arr * 2
 print(list_result)
 print(array_result)
+
+prices = np.array([100, 200, 300, 400, 500])
+discount = prices * 0.10
+final_price = prices - discount
+print(discount)
+print(final_price)
