@@ -42,3 +42,18 @@ print(a.dtype)
 
 a = np.array([10,20,30], dtype = float)
 print(a)
+
+
+marks = np.array([60, 70, 80, 90, 100])
+bonus = marks + 5
+final_marks = bonus * 1
+print(marks)
+print(bonus)
+print(final_marks)
+
+numbers = [10, 20, 30]
+list_result = numbers * 2
+arr = np.array(numbers)
+array_result = arr * 2
+print(list_result)
+print(array_result)
