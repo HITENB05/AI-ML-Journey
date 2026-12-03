@@ -24,3 +24,12 @@ print(b)
 np_a = np.array(a)
 np_b = np_a*2
 print(np_b)
+
+# these above was 1d numpy-array
+a = [[2,3,4,5],[6,7,8,9],[2,4,6,8]]
+print(a)
+b = np.array(a)
+print(b)       # 2d numpy array
+
+a = np.arange(5)
+print(np.linspace(0,10,5))
