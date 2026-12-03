@@ -36,3 +36,9 @@ print(a)
 
 b = np.linspace(0,10,6)
 print(b)
+
+a = np.array([True,False])
+print(a.dtype)
+
+a = np.array([10,20,30], dtype = float)
+print(a)
