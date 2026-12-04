@@ -161,6 +161,13 @@ print(temperature[1,1])
 # Display only the middle two sections.
 # Display only the first three products.
 # Display the bottom-right 2 × 2 portion of the matrix.
+inventory = np.full((4, 5), 100)
+print(inventory)
+inventory[:2, :] = inventory[:2, :] + 20
+inventory[:, -2:] = inventory[:, -2:] * 0.90
+print(inventory[1:3, :])
+print(inventory[:,:3])
+print(inventory[-2:,-2:])
 
 # A company has salary data for 4 employees:
 # salary = np.array([
@@ -178,3 +185,16 @@ print(temperature[1,1])
 # Increase all allowances by ₹1,000.
 # Increase the basic salary of the last two employees by 10%.
 # Display the final salary matrix.
+salary = np.array([
+ [30000, 5000],
+ [40000, 6000],
+ [50000, 8000],
+ [60000, 10000]
+ ])
+print(salary[1])
+print(salary[:,0])
+print(salary[:,1])
+salary[:,1] += 1000
+print(salary[:,1])
+salary[-2:,0] =  salary[-2:,0] * 1.1
+print(salary)
