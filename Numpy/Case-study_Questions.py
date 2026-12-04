@@ -89,3 +89,67 @@ print(Revenue)
 Forecast = Revenue * 1.05
 print(Forecast)
 
+print("QUESTION 8------>")
+# The array
+# Number of dimensions
+# Shape
+# Total number of values
+# Data type
+# Number of students
+# Number of subjects
+student_marks = np.array([
+[78, 85, 90, 88, 76],
+[92, 81, 85, 89, 95],
+[67, 72, 70, 75, 68],
+[88, 91, 94, 90, 87],
+[76, 80, 79, 82, 85]
+])
+print(student_marks)
+print(student_marks.ndim)
+print(student_marks.shape)
+print(student_marks.size)
+print(student_marks.dtype)
+print(student_marks.shape[0])
+print(student_marks.shape[1])
+
+print("QUESTION 8------>")
+# A college wants to initialize a marks table for 5 students and 4 subjects.
+# Initially, every student's marks are set to zero.
+# Create this using NumPy.
+# Then create another 5 × 4 array containing a default value of 50.
+student_marks = np.zeros((5, 4))
+print(student_marks)
+print(student_marks + 50)
+# OR
+updated = np.full((5, 4), 50)
+print(updated)
+
+print("QUESTION 9------>")
+# Five students have scores:
+# [45, 56, 67, 78, 89]
+# The teacher gives everyone 3 grace marks.
+# After that, the college applies a 10% scaling factor to the adjusted scores.
+# Calculate the final scores.
+scores = np.array([45, 56, 67, 78, 89])
+grace = scores + 3
+final_scores = grace*1.1
+print(grace)
+print(final_scores)
+
+print("QUESTION 10------>")
+# A company wants to set targets from ₹20,000 to ₹1,00,000.
+# Generate exactly 9 target values, equally spaced.
+# Then create actual sales:
+# [18000, 28000, 39000, 47000, 57000, 66000, 76000, 90000, 105000]
+# Calculate the difference between actual and target.
+targets = np.linspace(20000, 100000, 9)
+actual_sales = np.array([
+18000, 28000, 39000, 47000,
+57000, 66000, 76000, 90000, 105000
+])
+difference = actual_sales - targets
+print("Targets:", targets)
+print("Actual:", actual_sales)
+print("Difference:", difference)
+
+
