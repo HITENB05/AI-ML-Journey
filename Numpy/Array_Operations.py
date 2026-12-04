@@ -198,3 +198,19 @@ salary[:,1] += 1000
 print(salary[:,1])
 salary[-2:,0] =  salary[-2:,0] * 1.1
 print(salary)
+
+# A startup expects its monthly users to grow from 10,000 to 100,000 over 12 months.
+# Tasks
+# Generate monthly user targets using np.linspace().
+# Create month numbers using np.arange().
+# Display users expected in Month 1 and Month 12.
+# Display users expected from Months 4–8.
+# Increase all targets by another 15%.
+# Display the updated targets for the last 4 months.
+users = np.linspace(10000 , 100000 , 12)
+print(users)
+month = np.arange(1,13)
+print(month)
+print(users[3:8])
+users = users*1.15
+print(users)
