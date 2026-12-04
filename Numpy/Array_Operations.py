@@ -151,3 +151,30 @@ temperature[:,0] = temperature[:,0] + 2
 print(temperature[:,0])
 temperature[1,1] = 34
 print(temperature[1,1])
+
+# A warehouse has 4 storage sections and 5 products.
+# Initially, every product has a stock level of 100 units.
+# Tasks
+# Create a 4 × 5 array where every value is 100.
+# Increase the stock of the first two sections by 20 units.
+# Reduce stock of the last two products by 10%.
+# Display only the middle two sections.
+# Display only the first three products.
+# Display the bottom-right 2 × 2 portion of the matrix.
+
+# A company has salary data for 4 employees:
+# salary = np.array([
+# [30000, 5000],
+# [40000, 6000],
+# [50000, 8000],
+# [60000, 10000]
+# ])
+# Column 1 = Basic Salary
+# Column 2 = Allowance
+# Tasks
+# Display the complete information of the 2nd employee.
+# Display all basic salaries.
+# Display all allowances.
+# Increase all allowances by ₹1,000.
+# Increase the basic salary of the last two employees by 10%.
+# Display the final salary matrix.
