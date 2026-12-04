@@ -152,4 +152,56 @@ print("Targets:", targets)
 print("Actual:", actual_sales)
 print("Difference:", difference)
 
+print("QUESTION 11------>")
+# A dataset contains:
+# [10, 20, 30.5, 40, 50.75]
+# Create a NumPy array and display its data type.
+# Then create an integer version of the array.
+# Finally, multiply the integer array by 3.
+data = np.array([10, 20, 30.5, 40, 50.75])
+print("Original:", data)
+print("Original dtype:", data.dtype)
+integer_data = data.astype(int)
+result = integer_data * 3
+print("Integer array:", integer_data)
+print("Result:", result)
+
+print("QUESTION 12------>")
+# A company has product prices:
+# [499, 799, 1299, 1999, 2499]
+# The company wants to:
+# Increase all prices by 12%.
+# Add ₹50 packaging charges.
+# Calculate the final customer price.
+prices = np.array([499, 799, 1299, 1999, 2499])
+increase = prices * 0.12
+revised_price = prices + increase
+final_price = revised_price + 50
+print("Original prices:", prices)
+print("Revised prices:", revised_price)
+print("Final prices:", final_price)
+
+print("QUESTION 13------>")
+# A website offers:
+# First discount: 10%
+# Second discount: 5% on the already discounted price
+# Prices:
+# [1000, 2000, 3000, 4000]
+# Calculate the final prices.
+
+print("QUESTION 14------>")
+# A business has monthly revenue:
+# [80000, 95000, 110000, 125000, 140000, 155000]
+# The expected growth rate is 12%.
+# Calculate:
+# Expected increase.
+# Forecast revenue.
+# Create a target revenue array using linspace() from ₹80,000 to ₹1,60,000 with exactly 6 values.
+# Compare forecast revenue with the target
+
+print("QUESTION 15------>")
+# A factory wants to generate production quantities starting from 100 units, increasing by 50 units each day, for 10 days.
+# Create the array using arange().
+# Then increase every production target by 10%
+
 
