@@ -63,3 +63,34 @@ discount = prices * 0.10
 final_price = prices - discount
 print(discount)
 print(final_price)
+
+numbers = np.arange(2, 21, 3)
+print(numbers)
+print(numbers[0])
+print(numbers[-1])
+print(len(numbers))
+print(numbers * 2)
+
+values = np.linspace(0, 20, 5)
+print(values)
+doubled = values * 2
+print(doubled)
+print(values + 10)
+print(values / 2)
+
+attendance = np.zeros(5)
+print(attendance)
+attendance = attendance + 5
+print(attendance)
+attendance = attendance + 3
+print(attendance)
+attendance = attendance * 2
+print(attendance)
+
+salary = np.full(5, 30000)
+print(salary)
+increment = salary * 0.10
+print(increment)
+new_salary = salary + increment
+print(new_salary)
+print(new_salary * 2)
