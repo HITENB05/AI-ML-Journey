@@ -188,6 +188,9 @@ print("QUESTION 13------>")
 # Prices:
 # [1000, 2000, 3000, 4000]
 # Calculate the final prices.
+prices = np.array([1000, 2000, 3000, 4000])
+final_prices = prices * 0.90 * 0.95
+print(final_prices)
 
 print("QUESTION 14------>")
 # A business has monthly revenue:
