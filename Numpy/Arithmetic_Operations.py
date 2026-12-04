@@ -27,7 +27,7 @@ marks = np.array([
 ])
 print(marks[0,1])
 
-print(np.full(6,3))     # it's 1st parameter tells us  how many times and 2nd parameter tells what it is...
+print(np.full(6,3))     # it's 1st parameter tells us how many times and 2nd parameter tells what it is...
 print(np.full((6,3),2))
 
 # 0 - 10 all even numbers
