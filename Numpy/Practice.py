@@ -129,6 +129,42 @@ median = np.median(sales)
 # Month index with lowest revenue
 # Total annual revenue
 # Difference between highest and lowest revenue
+import numpy as np
+
+revenue = np.array([
+    120000, 135000, 128000, 145000,
+    150000, 138000, 160000, 172000,
+    155000, 148000, 180000, 195000
+])
+
+# 1. Average monthly revenue
+average = np.mean(revenue)
+
+# 2. Highest revenue
+highest = np.max(revenue)
+
+# 3. Lowest revenue
+lowest = np.min(revenue)
+
+# 4. Month index with highest revenue
+highest_month = np.argmax(revenue)
+
+# 5. Month index with lowest revenue
+lowest_month = np.argmin(revenue)
+
+# 6. Total annual revenue
+total = np.sum(revenue)
+
+# 7. Difference between highest and lowest
+difference = highest - lowest
+
+print("Average Monthly Revenue:", average)
+print("Highest Revenue:", highest)
+print("Lowest Revenue:", lowest)
+print("Highest Revenue Month Index:", highest_month)
+print("Lowest Revenue Month Index:", lowest_month)
+print("Total Annual Revenue:", total)
+print("Difference:", difference)
 
 # The following array contains sales made by 4 salespeople across 3 months.
 # sales = np.array([
@@ -144,3 +180,32 @@ median = np.median(sales)
 # Total sales for each month
 # Average sales for each month
 # Highest sales achieved by each salesperson
+import numpy as np
+
+sales = np.array([
+    [120, 150, 180],
+    [200, 170, 160],
+    [100, 140, 130],
+    [180, 190, 210]
+])
+
+# 1. Total sales by each salesperson
+total_sales_person = np.sum(sales, axis=1)
+
+# 2. Average sales by each salesperson
+avg_sales_person = np.mean(sales, axis=1)
+
+# 3. Total sales for each month
+total_sales_month = np.sum(sales, axis=0)
+
+# 4. Average sales for each month
+avg_sales_month = np.mean(sales, axis=0)
+
+# 5. Highest sales achieved by each salesperson
+highest_sales_person = np.max(sales, axis=1)
+
+print("Total sales by each salesperson:", total_sales_person)
+print("Average sales by each salesperson:", avg_sales_person)
+print("Total sales for each month:", total_sales_month)
+print("Average sales for each month:", avg_sales_month)
+print("Highest sales by each salesperson:", highest_sales_person)
