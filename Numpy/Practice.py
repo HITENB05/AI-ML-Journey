@@ -77,3 +77,31 @@ print(seat)
 print(seat[:3])
 print(seat[:,-2:])
 print(seat)
+# A teacher has recorded marks of 10 students:
+# marks = np.array([72, 85, 91, 64, 78, 88, 95, 70, 82, 76])
+# Find:
+# Total marks
+# Average marks
+# Highest marks
+# Lowest marks
+# Difference between highest and lowest marks
+# Index of the student with the highest marks
+marks = np.array([72, 85, 91, 64, 78, 88, 95, 70, 82, 76])
+print(np.sum(marks))
+print(np.mean(marks))
+print(np.max(marks))
+print(np.min(marks))
+a = np.max(marks) 
+b= np.min(marks)
+print(a-b)
+
+mx = marks[0]
+mxi = 0
+n = len(marks)
+for i in range(n):
+   if mx < marks[i]:
+    mx = marks[i]
+    mxi = i
+print(mx)
+print(mxi)
+print(np.argmax(marks))
