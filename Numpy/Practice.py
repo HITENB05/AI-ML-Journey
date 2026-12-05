@@ -105,3 +105,42 @@ for i in range(n):
 print(mx)
 print(mxi)
 print(np.argmax(marks))
+
+# A company's daily sales for 7 days are:
+# sales = np.array([45000, 47000, 49000, 52000, 50000, 48000, 250000])
+# Calculate the mean and median.
+# Then determine which measure better represents a typical sales day when considering the unusually large sale.
+# Also calculate the standard deviation
+sales = np.array([45000, 47000, 49000, 52000, 50000, 48000, 250000])
+mean = np.mean(sales)
+median = np.median(sales)
+
+# A business records revenue for 12 months:
+# revenue = np.array([
+# 120000, 135000, 128000, 145000,
+# 150000, 138000, 160000, 172000,
+# 155000, 148000, 180000, 195000
+# ])
+# Find:
+# Average monthly revenue
+# Highest revenue
+# Lowest revenue
+# Month index with highest revenue
+# Month index with lowest revenue
+# Total annual revenue
+# Difference between highest and lowest revenue
+
+# The following array contains sales made by 4 salespeople across 3 months.
+# sales = np.array([
+# [120, 150, 180],
+# [200, 170, 160],
+# [100, 140, 130],
+# [180, 190, 210]
+# ])
+# Rows represent salespeople and columns represent months.
+# Find:
+# Total sales by each salesperson
+# Average sales by each salesperson
+# Total sales for each month
+# Average sales for each month
+# Highest sales achieved by each salesperson
