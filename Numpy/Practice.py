@@ -55,3 +55,25 @@ financials = np.array([
 [200, 130]
 ])
 
+# A classroom has 6 rows and 5 seats per row.
+# Initially, all seats are empty.
+# 0 = Empty
+# 1 = Occupied
+# Tasks
+# Create a 6 × 5 array filled with zeros.
+# Mark the first seat of the first row as occupied.
+# Mark all seats in the 3rd row as occupied.
+# Mark the last two seats of the last row as occupied.
+# Display the first 3 rows.
+# Display the last 2 columns.
+# Display the complete seating matrix.
+seat = np.full((6,5),0)
+print(seat)
+seat[0,0]= 1
+seat[2]= 1
+print(seat)
+seat[5,-2:] = 1
+print(seat)
+print(seat[:3])
+print(seat[:,-2:])
+print(seat)
