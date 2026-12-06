@@ -253,3 +253,6 @@ print(mx)
 mn = np.min(consumption)
 print(mn)
 
+
+
+
