@@ -240,6 +240,7 @@ print(sales[sales > 300])
 # Calculate the new monthly projections if next year's consumption is expected to be 8% higher.
 consumption = np.array
 ([
+  
 180, 220, 195, 250,
 
 280, 310, 295, 270,
