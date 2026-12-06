@@ -246,10 +246,13 @@ consumption = np.array
 ])
 s = np.sum(consumption)
 print(s)
+
 m = np.mean(consumption)
 print(m)
+
 mx = np.max(consumption)
 print(mx)
+
 mn = np.min(consumption)
 print(mn)
 
