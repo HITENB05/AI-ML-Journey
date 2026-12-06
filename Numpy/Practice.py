@@ -241,9 +241,11 @@ print(sales[sales > 300])
 consumption = np.array
 ([
 180, 220, 195, 250,
+
 280, 310, 295, 270,
 240, 210, 190, 230
 ])
+
 s = np.sum(consumption)
 print(s)
 
