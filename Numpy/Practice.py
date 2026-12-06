@@ -245,6 +245,7 @@ consumption = np.array
 280, 310, 295, 270,
 
 240, 210, 190, 230
+
 ])
 
 s = np.sum(consumption)
