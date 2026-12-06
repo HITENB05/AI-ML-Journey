@@ -252,3 +252,4 @@ mx = np.max(consumption)
 print(mx)
 mn = np.min(consumption)
 print(mn)
+
