@@ -129,7 +129,7 @@ median = np.median(sales)
 # Month index with lowest revenue
 # Total annual revenue
 # Difference between highest and lowest revenue
-import numpy as np
+
 
 revenue = np.array([
     120000, 135000, 128000, 145000,
@@ -180,7 +180,7 @@ print("Difference:", difference)
 # Total sales for each month
 # Average sales for each month
 # Highest sales achieved by each salesperson
-import numpy as np
+
 
 sales = np.array([
     [120, 150, 180],
