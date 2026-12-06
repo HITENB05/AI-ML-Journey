@@ -209,3 +209,46 @@ print("Average sales by each salesperson:", avg_sales_person)
 print("Total sales for each month:", total_sales_month)
 print("Average sales for each month:", avg_sales_month)
 print("Highest sales by each salesperson:", highest_sales_person)
+
+
+sales = np.array([
+    [120, 150, 280],
+    [200, 370, 160],
+    [100, 140, 130],
+    [180, 490, 310]
+])
+# values greater than 200 in 1st row 
+print(sales[0][sales[0]>200])
+# sales greater than 300
+print(sales[sales > 300])
+
+
+# An electricity board records the monthly electricity consumption of a household for one year:
+# consumption = np.array([
+# 180, 220, 195, 250,
+# 280, 310, 295, 270,
+# 240, 210, 190, 230]
+# )
+# Perform the following:
+# Find the total annual consumption.
+# Calculate average monthly consumption.
+# Find the highest and lowest consumption.
+# Find the month index with the highest consumption.
+# Extract the first 6 months using slicing.
+# Extract alternate months.
+# Find all months where consumption was greater than the annual average.
+# Calculate the new monthly projections if next year's consumption is expected to be 8% higher.
+consumption = np.array
+([
+180, 220, 195, 250,
+280, 310, 295, 270,
+240, 210, 190, 230
+])
+s = np.sum(consumption)
+print(s)
+m = np.mean(consumption)
+print(m)
+mx = np.max(consumption)
+print(mx)
+mn = np.min(consumption)
+print(mn)
