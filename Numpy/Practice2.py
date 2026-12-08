@@ -41,6 +41,7 @@ std_avg = np.mean(marks,axis = 1)
 print(marks[std_avg > 75])
 # Highest mark obtained in each subject.
 print(np.max(marks,axis = 0))
+
 # The complete row of the student with the highest average.
 ind = np.argmax(std_avg)
 print(ind)
