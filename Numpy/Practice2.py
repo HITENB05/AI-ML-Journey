@@ -36,9 +36,11 @@ print(marks[:,1])
 print(np.mean(marks,axis = 1))
 # Average marks of every subject.
 print(np.mean(marks,axis = 0))
+
 # Students whose average is above 75.
 std_avg = np.mean(marks,axis = 1)
 print(marks[std_avg > 75])
+
 # Highest mark obtained in each subject.
 print(np.max(marks,axis = 0))
 
