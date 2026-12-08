@@ -64,3 +64,8 @@ print(ind)
 # Extract the last 4 products.
 # Calculate the square root of the final prices and round them to 2 decimal places.
 
+prices = np.array([
+499.50, 799.90, 1299.75,
+2499.50, 3999.90, 599.25,
+899.80, 1599.40
+])
