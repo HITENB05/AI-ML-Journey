@@ -222,3 +222,34 @@ print("Average sales for each month:", np.mean(sales, axis=0))
 
 # Highest sales by each salesperson
 print("Highest sales by salesperson:", np.max(sales, axis=1))
+
+# Give students this towards the end.
+# employees = np.array([
+# [101, 45000, 120000],
+# [102, 60000, 180000],
+# [103, 35000, 90000],
+# [104, 75000, 250000],
+# [105, 50000, 160000]
+# ])
+# Columns:
+# Employee_ID | Salary | Sale
+
+employees = np.array([
+[101, 45000, 120000],
+[102, 60000, 180000],
+[103, 35000, 90000],
+[104, 75000, 250000],
+[105, 50000, 160000]
+])
+# 1. Employees with sales >= ₹150,000 receive 5% commission otherwise 2% commision.
+# 2. Sales > 200000, excellent, 150000 --> good, else improvement.
+sales = employees[:,2]
+print(sales)
+category = np.where(
+    sales > 200000, "Excellent",
+    np.where(sales > 150000, "Good", "Needs Improvement")
+)
+
+print(category)
+commision  = np.where(sales >= 150000,sales*0.05,sales*0.02 )
+print(commision)
