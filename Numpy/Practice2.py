@@ -63,9 +63,6 @@ print(ind)
 # Find the most expensive original product.
 # Extract the last 4 products.
 # Calculate the square root of the final prices and round them to 2 decimal places.
-
-import numpy as np
-
 prices = np.array([
     499.50, 799.90, 1299.75,
     2499.50, 3999.90, 599.25,
@@ -98,3 +95,16 @@ final_prices[mask] = discounted
 
 # Square root of final prices, rounded to 2 decimals
 print("Square roots:", np.round(np.sqrt(final_prices), 2))
+
+# Suppose a loan applicant must satisfy both:
+# salary >= ₹50,000
+# credit score >= 700
+# then approve, else reject
+# salary = np.array([60000, 40000, 75000, 55000, 30000])
+# credit_score = np.array([720, 750, 680, 710, 800])
+salary = np.array([60000, 40000, 75000, 55000, 30000])
+credit_score = np.array([720, 750, 680, 710, 800])
+approve = (salary >= 50000) & (credit_score >= 700)
+print(approve)
+ans = np.where(approve, "Approve", "Reject")
+print(ans)
