@@ -104,7 +104,62 @@ print("Square roots:", np.round(np.sqrt(final_prices), 2))
 # credit_score = np.array([720, 750, 680, 710, 800])
 salary = np.array([60000, 40000, 75000, 55000, 30000])
 credit_score = np.array([720, 750, 680, 710, 800])
+
 approve = (salary >= 50000) & (credit_score >= 700)
 print(approve)
+
 ans = np.where(approve, "Approve", "Reject")
 print(ans)
+
+# Suppose a customer receives free shipping if:
+# order value >= ₹1,000
+# OR
+# customer is a premium customer.
+# order_value = np.array([500, 1200, 700, 800, 1500])
+# premium = np.array([False, False, True, False, True])
+order_value = np.array([500, 1200, 700, 800, 1500])
+premium = np.array([False, False, True, False, True])
+free = (order_value > 1000) | (premium == True)
+print(free)
+is_free = np.where(free, "Free", "Paid")
+print(np.where(is_free ,"Free","Paid"))
+students = np.array([
+[101, 78, 85, 92],
+[102, 45, 55, 60],
+[103, 91, 88, 95],
+[104, 62, 70, 68],
+[105, 35, 42, 50]
+])
+# Student_ID | Python | SQL | ML
+# calculate avg marks of each student
+# Let's classify students as:
+# Average >= 85 → Excellent
+# Average >= 60 → Good
+# Average >= 50 → Pass
+# Otherwise → Fail
+
+avg_m = np.mean(students[:, 1:], axis = 1)
+print(avg_m)
+ans = np.where(avg_m >= 85, "Excellent", np.where(avg_m >= 60, "Good", np.where(avg_m >= 50, "Pass", "Fail")))
+print(ans)
+
+# A business records revenue for 12 months:
+# revenue = np.array([
+# 120000, 135000, 128000, 145000,
+# 150000, 138000, 160000, 172000,
+# 155000, 148000, 180000, 195000
+# ])
+# Find:
+# Average monthly revenue
+# Highest revenue
+# Lowest revenue
+# Month index with highest revenue
+# Month index with lowest revenue
+# Total annual revenue
+# Difference between highest and lowest revenue
+revenue = np.array([
+120000, 135000, 128000, 145000,
+150000, 138000, 160000, 172000,
+155000, 148000, 180000, 195000
+])
+avg_r = np.round(np.mean(revenue),2)
