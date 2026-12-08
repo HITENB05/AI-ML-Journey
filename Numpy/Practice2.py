@@ -163,3 +163,14 @@ revenue = np.array([
 155000, 148000, 180000, 195000
 ])
 avg_r = np.round(np.mean(revenue),2)
+
+
+max_r = np.max(revenue)
+print(max_r)
+# Lowest revenue
+min_r = np.min(revenue)
+print(min_r)
+# Month index with highest revenue
+print(np.argmax(revenue))
+# Month index with lowest revenue
+print(np.argmin(revenue)) 
