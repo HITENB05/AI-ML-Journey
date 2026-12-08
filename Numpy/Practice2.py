@@ -174,3 +174,5 @@ print(min_r)
 print(np.argmax(revenue))
 # Month index with lowest revenue
 print(np.argmin(revenue)) 
+# Total annual revenue
+print(np.sum(revenue))
