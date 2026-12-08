@@ -176,3 +176,12 @@ print(np.argmax(revenue))
 print(np.argmin(revenue)) 
 # Total annual revenue
 print(np.sum(revenue))
+# show the quaterly total revenue.
+qtr = []
+qtr.append(revenue[:3])
+qtr.append(revenue[3:6])
+qtr.append(revenue[6:9])
+qtr.append(revenue[9:12])
+print(qtr)
+q_n = np.array(qtr)
+print(np.sum(q_n, axis = 1))
