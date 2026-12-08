@@ -185,3 +185,40 @@ qtr.append(revenue[9:12])
 print(qtr)
 q_n = np.array(qtr)
 print(np.sum(q_n, axis = 1))
+# Difference between highest and lowest revenue
+print(np.max(revenue) - np.min(revenue))
+# The following array contains sales made by 4 salespeople across 3 months.
+# sales = np.array([
+# [120, 150, 180],
+# [200, 170, 160],
+# [100, 140, 130],
+# [180, 190, 210]
+# ])
+# Rows represent salespeople and columns represent months.
+# Find:
+# Total sales by each salesperson
+# Average sales by each salesperson
+# Total sales for each month
+# Average sales for each month
+# Highest sales achieved by each salesperson
+sales = np.array([
+[120, 150, 180],
+[200, 170, 160],
+[100, 140, 130],
+[180, 190, 210]
+])
+
+# Total sales by each salesperson
+print("Total sales by salesperson:", np.sum(sales, axis=1))
+
+# Average sales by each salesperson
+print("Average sales by salesperson:", np.mean(sales, axis=1))
+
+# Total sales for each month
+print("Total sales for each month:", np.sum(sales, axis=0))
+
+# Average sales for each month
+print("Average sales for each month:", np.mean(sales, axis=0))
+
+# Highest sales by each salesperson
+print("Highest sales by salesperson:", np.max(sales, axis=1))
