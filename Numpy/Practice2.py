@@ -64,18 +64,37 @@ print(ind)
 # Extract the last 4 products.
 # Calculate the square root of the final prices and round them to 2 decimal places.
 
+import numpy as np
+
 prices = np.array([
-499.50, 799.90, 1299.75,
-2499.50, 3999.90, 599.25,
-899.80, 1599.40
+    499.50, 799.90, 1299.75,
+    2499.50, 3999.90, 599.25,
+    899.80, 1599.40
 ])
 
-# Round prices to the nearest whole number
+# 1. Round prices to nearest whole number
+print("Rounded prices:", np.round(prices))
 
-# Find products costing more than ₹1,000
+# 2. Find products costing more than ₹1,000
+mask = prices > 1000
+print("Products above ₹1,000:", prices[mask])
 
-# Calculate a 15% discount only on products costing more than ₹1,000
+# 3. Calculate 15% discount on those products
+discounted = prices[mask] * 0.85
+print("Discounted prices:", discounted)
 
-# Calculate the average discounted price of those product
+# 4. Average discounted price
+print("Average discounted price:", np.mean(discounted))
 
-# Find the most expensive original product.
+# 5. Most expensive original product
+print("Most expensive product:", np.max(prices))
+
+# 6. Extract last 4 products
+print("Last 4 products:", prices[-4:])
+
+# 7. Calculate final prices after discount
+final_prices = prices.copy()
+final_prices[mask] = discounted
+
+# Square root of final prices, rounded to 2 decimals
+print("Square roots:", np.round(np.sqrt(final_prices), 2))
