@@ -69,3 +69,13 @@ prices = np.array([
 2499.50, 3999.90, 599.25,
 899.80, 1599.40
 ])
+
+# Round prices to the nearest whole number
+
+# Find products costing more than ₹1,000
+
+# Calculate a 15% discount only on products costing more than ₹1,000
+
+# Calculate the average discounted price of those product
+
+# Find the most expensive original product.
