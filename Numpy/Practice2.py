@@ -34,6 +34,7 @@ print(marks[2])
 print(marks[:,1])
 # Average marks of every student.
 print(np.mean(marks,axis = 1))
+
 # Average marks of every subject.
 print(np.mean(marks,axis = 0))
 
