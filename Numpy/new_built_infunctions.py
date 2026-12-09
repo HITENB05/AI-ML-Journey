@@ -355,3 +355,24 @@ net_amt = np.sum(transactions)
 print(net_amt)
 abs_t = np.abs(transactions)
 print(abs_t)
+
+# Find transactions whose absolute value is above the average absolute transaction.
+# Find the largest deposit.
+# Find the largest withdrawal.
+# Create labels Credit and Debit .
+# Find percentage of transactions whose absolute value is greater than ₹10,000.
+# Reshape the data into 3 × 5.
+# Calculate total transaction value for each row
+avg_abs_t = np.mean(abs_t)
+print(avg_abs_t)
+print(transactions[abs_t > avg_abs_t])
+print(np.max(transactions))
+print(np.min(transactions))
+labels = np.where(transactions > 0, "Credit", "Debit")
+print(labels)
+abs10k = abs_t[abs_t > 10000]
+print(abs10k)
+m = len(abs10k)
+n = len(abs_t)
+perc = m*100/n
+print(perc)
