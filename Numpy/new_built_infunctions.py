@@ -44,3 +44,56 @@ avg = np.mean(revenue)
 print(revenue[revenue > avg])
 discount = np.where(price > 1000 , 0.9*price,price)
 print(discount)
+b = np.round(discount)
+print(b)
+total_quantity = np.sum(quantity)
+print(total_quantity)
+c = np.median(price)
+print(c)
+criteria = (price > c) & (quantity >= 5)
+price[criteria]
+
+
+# A college has performance scores for 24 assessments:
+scores = np.array([
+72, 81, 65, 90,
+77, 88, 69, 91,
+73, 84, 60, 75,
+82, 79, 95, 68,
+71, 86, 89, 93,
+66, 74, 80, 87
+])
+# Assume there are 6 students and 4 assessments per student.
+# Verify the number of elements.
+# Reshape the array into a 6 × 4 matrix.
+# Calculate the average score for each student.
+# Find the highest score achieved by each student.
+print(np.size(scores))
+print(scores.reshape(6,4))
+new_s = scores.reshape(6,4)
+avg_scores = np.mean(new_s,axis = 1)
+print(avg_scores)
+high_score = np.max(new_s,axis =1)
+print(high_score)
+
+# 1.Find the student index having the highest overall average.
+
+# 2.Create performance labels:
+# average >= 85 → "Excellent"
+# average >= 70 → "Good"
+# average >= 50 → "Pass"
+# otherwise → "Fail"
+
+# 3.Extract students whose average is above the overall average
+avg_scores = np.mean(new_s,axis = 1)
+print("1.",np.argmax(avg_scores))
+
+x = np.where(avg_scores >= 85, "Excellent", np.where(avg_scores >= 70, "Good", np.where(avg_scores >= 50, "Pass", "Fail")))
+print("2.",x)
+avg_sc = np.mean(scores)
+ans = np.where(avg_scores > avg_sc, "Yes", "No")
+print("3.",ans)
+
+# Extract the last two assessments of every student.
+# Flatten the complete matrix.
+# Calculate the percentage of all assessment scores that are above 80.
