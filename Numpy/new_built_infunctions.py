@@ -331,4 +331,27 @@ print("\nMean Pixel Value:", np.mean(pixels))
 print("Minimum Pixel Value:", np.min(pixels))
 print("Maximum Pixel Value:", np.max(pixels))
 
-
+# A bank account has the following transactions:
+transactions = np.array([
+5000, -2000, 15000, -4500, 7000,
+-12000, 25000, -3000, 8000, -18000,
+4500, 22000, -6000, 9000, -2500
+])
+# Positive values represent deposits and negative values represent withdrawals
+# Extract deposits.
+# Extract withdrawals.
+# Calculate total deposits and withdrawals.
+# Calculate net transaction amount.
+# Calculate absolute transaction values.
+deposits = transactions[transactions > 0]
+print(deposits)
+withdrawals = transactions[transactions < 0]
+print(withdrawals)
+total_d = np.sum(deposits)
+total_w = np.sum(withdrawals)
+print(total_d)
+print(total_w)
+net_amt = np.sum(transactions)
+print(net_amt)
+abs_t = np.abs(transactions)
+print(abs_t)
