@@ -376,3 +376,56 @@ m = len(abs10k)
 n = len(abs_t)
 perc = m*100/n
 print(perc)
+t_new = transactions.reshape(3,5)
+print(t_new)
+row_sm = np.sum(t_new, axis = 1)
+print(row_sm)
+
+
+# A factory has four machines operating for six days:
+production = np.array([
+[120, 135, 128, 145, 150, 138],
+[110, 125, 118, 130, 142, 135],
+[160, 155, 170, 165, 180, 175],
+[95, 105, 100, 115, 108, 120]
+])
+# Calculate total production by machine.
+# Calculate total production by day.
+# Calculate average production of each machine.
+# Find the machine with the highest average production.
+# Find the day with the lowest production.
+production = np.array([
+[120, 135, 128, 145, 150, 138],
+[110, 125, 118, 130, 142, 135],
+[160, 155, 170, 165, 180, 175],
+[95, 105, 100, 115, 108, 120]
+])
+machine_total_p = np.sum(production, axis = 1)
+machine_total_p
+
+# Calculate total production by day.
+day_total_p = np.sum(production, axis = 0)
+day_total_p
+
+# Calculate average production of each machine.
+machine_avg = np.mean(production, axis = 1)
+machine_avg
+
+# Find the machine with the highest average production.
+ind = np.argmax(machine_avg)
+ind
+np.int64(2)
+production[ind]
+
+# Find the day with the lowest production.
+day_total_p
+
+np.argmin(day_total_p)
+np.int64(0)
+# Find values above the overall average.
+# Increase production values below 120 by 5%.
+# Extract alternate days.
+# Extract the last 3 days for machines 1 and 3.
+# Create "High" and "Normal" labels based on the overall average.
+# Find values above the overall average.
+printoverall_avg = np.mean(production)
