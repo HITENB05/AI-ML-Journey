@@ -97,3 +97,52 @@ print("3.",ans)
 # Extract the last two assessments of every student.
 # Flatten the complete matrix.
 # Calculate the percentage of all assessment scores that are above 80.
+print(new_s[:, -2:])
+print(scores.flatten())
+grt_80 = scores[scores > 80]
+print(grt_80)
+a = len(grt_80)
+n = len(scores)
+perc = a*100/n
+print(perc)
+print("Next -------->>")
+
+
+
+
+# A company's monthly sales for one year are:
+sales = np.array([
+120000, 135000, 128000, 150000,
+160000, 172000, 165000, 180000,
+195000, 210000, 205000, 225000
+])
+# Calculate the average monthly sales.
+# Find the median sales.
+# Find the month with the highest sales.
+# Calculate the standard deviation
+print(np.mean(sales))
+print(np.median(sales))
+print(np.argmax(sales))
+print(np.std(sales))
+
+# Create a forecast for the next 6 months using np.linspace() between:
+# the minimum observed sales
+# and 20% above the maximum observed sales.
+# Round the forecast values to the nearest rupee.
+# Combine the original sales and forecast into one 18-element array.
+# Reshape the combined array into 3 × 6.
+# Calculate the average sales for each row.
+# Identify values that are greater than the overall median.
+mn_s = np.min(sales)
+mx_s = np.max(sales)
+mx_s20 = mx_s*1.2
+forecast = np.linspace(mn_s, mx_s20,6)
+print(forecast)
+print(np.round(forecast,2))
+r_s = np.round(forecast,2)
+n_s = np.append(sales, r_s)
+print(n_s)
+ans = n_s.reshape(3,6)
+print(ans)
+np.mean(ans, axis = 1)
+print(np.where(n_s > np.median(n_s), "Yes", "No"))
