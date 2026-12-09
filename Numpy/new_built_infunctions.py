@@ -193,3 +193,140 @@ perc = c*100/n
 new_t = temperature.reshape(4,5)
 print(new_t)
 
+# Consider the following employee data:
+employees = np.array([
+[101, 42000, 3, 450000],
+[102, 65000, 6, 720000],
+[103, 38000, 2, 300000],
+[104, 90000, 8, 950000],
+[105, 55000, 5, 610000],
+[106, 72000, 7, 830000]
+])
+# Columns represent:
+# Employee_ID
+# Salary
+# Experience
+# Annual_Sales
+# Extract salary, experience and annual sales.
+# Calculate sales-to-salary ratio.
+# Find the employee with the highest annual sales.
+# Find employees having at least 5 years experience AND sales above ₹600,000.
+# Calculate bonus:
+# Sales >= ₹800,000 → 10%
+# Sales >= ₹600,000 → 7%
+# Otherwise → 3%
+# Calculate total bonus amount.
+# Find average salary of employees receiving a 10% bonus.
+# Find median salary.
+# Find employees whose salary is above median salary but experience is less than 6 years
+# Round sales-to-salary ratio to 2 decimal places
+# ind ndim, shape and size.
+# Extract the central 4 × 4 region.
+# Increase the central region by 20%.
+# Cap all pixel values above 100 at 100.
+# Find mean, minimum and maximum pixel values
+
+import numpy as np
+
+# ==========================================
+# PART 1: EMPLOYEE SALARY & SALES ANALYSIS
+# ==========================================
+
+# Columns: Employee_ID, Salary, Experience, Annual_Sales
+
+employees = np.array([
+    [101, 40000, 3, 500000],
+    [102, 50000, 6, 850000],
+    [103, 35000, 5, 650000],
+    [104, 60000, 8, 900000],
+    [105, 45000, 4, 550000],
+    [106, 55000, 7, 750000]
+])
+
+# Extract columns
+salary = employees[:, 1]
+experience = employees[:, 2]
+sales = employees[:, 3]
+
+print("========== EMPLOYEE ANALYSIS ==========")
+
+# 1. Sales-to-salary ratio
+ratio = sales / salary
+print("\nSales-to-Salary Ratio:", np.round(ratio, 2))
+
+# 2. Employee with highest annual sales
+index = np.argmax(sales)
+print("\nEmployee with Highest Sales:")
+print("Employee ID:", employees[index, 0])
+print("Annual Sales:", sales[index])
+
+# 3. Employees with experience >= 5 AND sales > 600000
+result = (experience >= 5) & (sales > 600000)
+print("\nEmployees with 5+ Years Experience and Sales > 600000:")
+print(employees[result])
+
+# 4. Calculate bonus percentage
+bonus = np.where(
+    sales >= 800000, 10,
+    np.where(sales >= 600000, 7, 3)
+)
+print("\nBonus Percentage:", bonus)
+
+# 5. Calculate bonus amount
+bonus_amount = salary * bonus / 100
+print("\nBonus Amount:", bonus_amount)
+print("Total Bonus Amount:", np.sum(bonus_amount))
+
+# 6. Average salary of employees receiving 10% bonus
+avg_salary = np.mean(salary[bonus == 10])
+print("\nAverage Salary of 10% Bonus Employees:", avg_salary)
+
+# 7. Median salary
+median_salary = np.median(salary)
+print("\nMedian Salary:", median_salary)
+
+# 8. Salary above median AND experience < 6
+result = (salary > median_salary) & (experience < 6)
+print("\nEmployees with Salary Above Median and Experience < 6:")
+print(employees[result])
+
+
+# ==========================================
+# PART 2: IMAGE / PIXEL ARRAY MANIPULATION
+# ==========================================
+
+pixels = np.array([
+    [10, 20, 30, 40, 50, 60],
+    [15, 25, 35, 45, 55, 65],
+    [20, 30, 40, 50, 60, 70],
+    [25, 35, 45, 55, 65, 75],
+    [30, 40, 50, 60, 70, 80],
+    [35, 45, 55, 65, 75, 85]
+])
+
+print("\n========== PIXEL ANALYSIS ==========")
+
+# 1. ndim, shape and size
+print("\nDimensions:", pixels.ndim)
+print("Shape:", pixels.shape)
+print("Size:", pixels.size)
+
+# 2. Extract central 4x4 region
+central = pixels[1:5, 1:5]
+print("\nCentral 4x4 Region:")
+print(central)
+
+# 3. Increase central region by 20%
+pixels[1:5, 1:5] = pixels[1:5, 1:5] * 1.20
+print("\nAfter Increasing Central Region by 20%:")
+print(pixels)
+
+# 4. Cap pixel values above 100 at 100
+pixels = np.clip(pixels, 0, 100)
+print("\nAfter Capping Values at 100:")
+print(pixels)
+
+# 5. Mean, minimum and maximum
+print("\nMean Pixel Value:", np.mean(pixels))
+print("Minimum Pixel Value:", np.min(pixels))
+print("Maximum Pixel Value:", np.max(pixels))
