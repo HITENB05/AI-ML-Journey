@@ -146,3 +146,50 @@ ans = n_s.reshape(3,6)
 print(ans)
 np.mean(ans, axis = 1)
 print(np.where(n_s > np.median(n_s), "Yes", "No"))
+
+
+# A factory collects temperatures from 20 sensor readings:
+temperature = np.array([
+28.5, 31.2, 29.8, 35.6, 38.1,
+40.2, 27.9, 30.5, 42.3, 39.8,
+36.4, 33.2, 29.1, 41.7, 44.2,
+31.8, 34.5, 37.6, 26.9, 43.1
+])
+# Calculate mean, median, minimum and maximum.
+print(np.mean(temperature))
+print(np.median(temperature))
+print(np.min(temperature))
+print(np.max(temperature))
+# Calculate variance and standard deviation.
+print(np.var(temperature))
+print(np.std(temperature))
+# Find all temperatures more than one standard deviation above the mean.
+new_t = temperature[ temperature > (np.mean(temperature) + np.std(temperature))]
+print(new_t)
+# Calculate the absolute difference between every temperature and the mean.
+deviation = np.abs(temperature - np.mean(temperature))
+print(deviation)
+# Find the five readings having the largest deviation from the mean.
+largest_deviation = np.sort(deviation)
+print(largest_deviation)
+# Round all temperatures to the nearest whole number.
+large5 = largest_deviation[-5:]
+print(large5)
+
+# Categorize temperatures:
+# >= 40 → "Critical"
+# >= 35 → "Warning"
+# Otherwise → "Normal"
+# Find the number and percentage of critical readings.
+# Reshape the readings into a 4 × 5 array.
+# Find the average temperature for each row
+cat_t = np.where(temperature >= 40, "Critical", np.where(temperature >= 35, "Warning", "Normal"))
+print(cat_t)
+critical_t = cat_t[ cat_t == "Critical"]
+c = len(critical_t)
+n = len(cat_t)
+perc = c*100/n
+# Reshape the readings into a 4 × 5 array.
+new_t = temperature.reshape(4,5)
+print(new_t)
+
