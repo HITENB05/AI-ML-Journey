@@ -330,3 +330,5 @@ print(pixels)
 print("\nMean Pixel Value:", np.mean(pixels))
 print("Minimum Pixel Value:", np.min(pixels))
 print("Maximum Pixel Value:", np.max(pixels))
+
+
