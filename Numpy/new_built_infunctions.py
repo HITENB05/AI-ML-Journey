@@ -24,3 +24,23 @@ price = np.array([
 700, 1800, 650, 1300, 500, 2500
 ])
 
+# Calculate revenue for every product.
+# Calculate the total revenue.
+# Find the product index generating the highest revenue.
+# Extract the revenue of the last five products.
+revenue = quantity * price
+print(revenue)
+print(revenue.sum())
+print(np.argmax(revenue))
+print(revenue[-5:])
+
+# Find products whose revenue is above the average revenue.
+# Apply a 10% discount only to products whose price is greater than ₹1,000.
+# Round the discounted prices to two decimal places.
+# Calculate the total quantity sold.
+# Find the median product price.
+# Identify products whose price is above the median and whose quantity is at least 5
+avg = np.mean(revenue)
+print(revenue[revenue > avg])
+discount = np.where(price > 1000 , 0.9*price,price)
+print(discount)
