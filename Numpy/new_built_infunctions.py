@@ -573,5 +573,64 @@ points = np.array([
 # Categorize:
 # Flatten the coordinate array.
 # Find percentage of Long-distance deliveries.
-# Find the size of the flattened array.
+# Find the size of the flattened array.    
+# 1. Extract x and y coordinates
+x = points[:, 0]
+y = points[:, 1]
 
+print("X coordinates:", x)
+print("Y coordinates:", y)
+
+# 2. Calculate distance from origin for every location
+distance = np.sqrt(x**2 + y**2)
+print("Distances:", distance)
+
+# 3. Round distances to 2 decimal places
+rounded_distance = np.round(distance, 2)
+print("Rounded distances:", rounded_distance)
+
+# 4. Find nearest location
+nearest = np.argmin(distance)
+print("Nearest location:", nearest + 1)
+print("Nearest location coordinates:", points[nearest])
+print("Minimum distance:", rounded_distance[nearest])
+
+# 5. Find farthest location
+farthest = np.argmax(distance)
+print("Farthest location:", farthest + 1)
+print("Farthest location coordinates:", points[farthest])
+print("Maximum distance:", rounded_distance[farthest])
+
+# 6. Find average distance
+avg_distance = np.mean(distance)
+print("Average distance:", np.round(avg_distance, 2))
+
+# 7. Find locations above average distance
+above_avg = points[distance > avg_distance]
+print("Locations above average distance:\n", above_avg)
+
+# 8. Categorize deliveries:
+# Distance >= 30 → Long
+# Distance >= 15 → Medium
+# Otherwise → Short
+
+category = np.where(
+    distance >= 30, "Long",
+    np.where(distance >= 15, "Medium", "Short")
+)
+
+print("Delivery categories:", category)
+
+# 9. Flatten the coordinate array
+flat_points = points.flatten()
+print("Flattened array:", flat_points)
+
+# 10. Find percentage of Long-distance deliveries
+long_count = np.sum(category == "Long")
+total_deliveries = len(category)
+
+long_percentage = (long_count / total_deliveries) * 100
+print("Percentage of Long-distance deliveries:", long_percentage, "%")
+
+# 11. Find size of flattened array
+print("Size of flattened array:", flat_points.size)
