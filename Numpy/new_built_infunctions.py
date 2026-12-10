@@ -506,3 +506,72 @@ print(high_int)
 criteria = (loan_amount > 400000) & (interest_rate > 9)
 print(loan_amount[criteria])
 
+# Categorize loans:
+# Rate >= 10 → High
+# Rate >= 9 → Medium
+# Otherwise → Low
+# Round interest to 2 decimal places.
+# Find median loan amount.
+# Find loans above median amount AND interest above average interest.
+# Calculate standard deviation of interest rates.
+# 1. Categorize loans:
+# Rate >= 10 → High
+# Rate >= 9 → Medium
+# Otherwise → Low
+
+loan_category = np.where(
+    interest_rate >= 10, "High",
+    np.where(interest_rate >= 9, "Medium", "Low")
+)
+
+print("Loan categories:", loan_category)
+
+# 2. Round interest to 2 decimal places
+rounded_interest = np.round(interest_rate, 2)
+print("Rounded interest rates:", rounded_interest)
+
+# 3. Find median loan amount
+median_amount = np.median(loan_amount)
+print("Median loan amount:", median_amount)
+
+# 4. Find loans above median amount AND interest above average interest
+average_interest = np.mean(interest_rate)
+
+condition = (loan_amount > median_amount) & (interest_rate > average_interest)
+
+filtered_loans = loan_amount[condition]
+print("Loans above median amount and average interest:", filtered_loans)
+
+# 5. Calculate standard deviation of interest rates
+std_interest = np.std(interest_rate)
+print("Standard deviation of interest rates:", std_interest)
+
+# The coordinates of eight delivery locations are:
+points = np.array([
+[3, 4],
+[5, 12],
+[8, 15],
+[7, 24],
+[9, 40],
+[12, 35],
+[15, 20],
+[6, 8]
+])
+# Each row contains:
+# [x, y]
+# Calculate distance from the origin using:
+# distance = √(x² + y²)
+# Extract x and y coordinates.
+# if >= 30 → Long
+# elseif >= 15 → Medium
+# Otherwise → Short
+# Calculate distance for every location.
+# Round distances to 2 decimals.
+# Find nearest and farthest location.
+# Find average distance.
+# Find locations above average distance.
+# Categorize:
+# Flatten the coordinate array.
+# Find percentage of Long-distance deliveries.
+# Find the size of the flattened array.
+
