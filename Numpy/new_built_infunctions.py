@@ -480,3 +480,29 @@ print("Last 3 days for machines 1 and 3:\n", result)
 # 10. Create High and Normal labels based on overall average
 labels = np.where(production > overall_avg, "High", "Normal")
 print("Production labels:\n", labels)
+
+# Consider the following loan portfolio:
+loan_amount = np.array([
+100000, 250000, 500000, 750000,
+120000, 350000, 900000, 450000
+])
+interest_rate = np.array([
+8.5, 9.2, 8.8, 10.1,
+7.9, 9.5, 10.5, 8.7
+])
+# Calculate annual interest for every loan.
+annual_interest = (loan_amount*interest_rate)/100
+print(annual_interest )
+# Calculate total interest.
+total_interest = np.sum(annual_interest)
+print(total_interest)
+# Calculate average interest.
+avg_int = np.mean(annual_interest)
+print(avg_int)
+# Find the loan generating the highest interest.
+high_int = np.argmax(annual_interest)
+print(high_int)
+# Find loans above ₹400,000 with interest rate above 9%.
+criteria = (loan_amount > 400000) & (interest_rate > 9)
+print(loan_amount[criteria])
+
