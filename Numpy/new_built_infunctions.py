@@ -429,7 +429,7 @@ np.int64(0)
 # Create "High" and "Normal" labels based on the overall average.
 # Find values above the overall average.
 printoverall_avg = np.mean(production)
-import numpy as np
+
 
 production = np.array([
     [120, 135, 128, 145, 150, 138],
