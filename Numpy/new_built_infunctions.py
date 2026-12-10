@@ -429,3 +429,54 @@ np.int64(0)
 # Create "High" and "Normal" labels based on the overall average.
 # Find values above the overall average.
 printoverall_avg = np.mean(production)
+import numpy as np
+
+production = np.array([
+    [120, 135, 128, 145, 150, 138],
+    [110, 125, 118, 130, 142, 135],
+    [160, 155, 170, 165, 180, 175],
+    [95, 105, 100, 115, 108, 120]
+])
+
+# 1. Calculate total production by machine
+machine_total_p = np.sum(production, axis=1)
+print("Total production by machine:", machine_total_p)
+
+# 2. Calculate total production by day
+day_total_p = np.sum(production, axis=0)
+print("Total production by day:", day_total_p)
+
+# 3. Calculate average production of each machine
+machine_avg = np.mean(production, axis=1)
+print("Average production by machine:", machine_avg)
+
+# 4. Find the machine with the highest average production
+ind = np.argmax(machine_avg)
+print("Machine with highest average production:", ind + 1)
+print("Highest average production:", machine_avg[ind])
+
+# 5. Find the day with the lowest production
+lowest_day = np.argmin(day_total_p)
+print("Day with lowest production:", lowest_day + 1)
+
+# 6. Find values above the overall average
+overall_avg = np.mean(production)
+above_avg = production[production > overall_avg]
+print("Overall average:", overall_avg)
+print("Values above overall average:", above_avg)
+
+# 7. Increase production values below 120 by 5%
+production[production < 120] = production[production < 120] * 1.05
+print("Production after 5% increase:", production)
+
+# 8. Extract alternate days
+alternate_days = production[:, ::2]
+print("Alternate days production:\n", alternate_days)
+
+# 9. Extract the last 3 days for machines 1 and 3
+result = production[[0, 2], -3:]
+print("Last 3 days for machines 1 and 3:\n", result)
+
+# 10. Create High and Normal labels based on overall average
+labels = np.where(production > overall_avg, "High", "Normal")
+print("Production labels:\n", labels)
