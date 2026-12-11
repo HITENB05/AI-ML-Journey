@@ -629,6 +629,7 @@ print("Flattened array:", flat_points)
 long_count = np.sum(category == "Long")
 total_deliveries = len(category)
 
+
 long_percentage = (long_count / total_deliveries) * 100
 print("Percentage of Long-distance deliveries:", long_percentage, "%")
 
