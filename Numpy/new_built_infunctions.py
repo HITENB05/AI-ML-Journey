@@ -621,6 +621,7 @@ category = np.where(
 
 print("Delivery categories:", category)
 
+
 # 9. Flatten the coordinate array
 flat_points = points.flatten()
 print("Flattened array:", flat_points)
