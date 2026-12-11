@@ -632,5 +632,6 @@ total_deliveries = len(category)
 long_percentage = (long_count / total_deliveries) * 100
 print("Percentage of Long-distance deliveries:", long_percentage, "%")
 
+
 # 11. Find size of flattened array
 print("Size of flattened array:", flat_points.size)
