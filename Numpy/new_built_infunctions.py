@@ -614,6 +614,7 @@ print("Locations above average distance:\n", above_avg)
 # Distance >= 15 → Medium
 # Otherwise → Short
 
+
 category = np.where(
     distance >= 30, "Long",
     np.where(distance >= 15, "Medium", "Short")
