@@ -618,7 +618,6 @@ category = np.where(
     distance >= 30, "Long",
     np.where(distance >= 15, "Medium", "Short")
 )
-
 print("Delivery categories:", category)
 
 
