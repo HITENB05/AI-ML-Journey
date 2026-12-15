@@ -78,6 +78,7 @@ print(doubled)
 print(values + 10)
 print(values / 2)
 
+
 attendance = np.zeros(5)
 print(attendance)
 attendance = attendance + 5
